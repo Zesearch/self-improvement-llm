@@ -2,14 +2,6 @@
 
 # Self-Improvement of Large Language Models: A Technical Overview and Future Outlook
 
-<h3 style="margin-top: 0.25rem;">
-  Haoyan Yang · Mario Xerri · Solha Park · Huajian Zhang
-  <br>
-  Yiyang Feng · Sai Akhil Kogilathota · Jiawei Zhou
-  <br><br>
-  Zesearch NLP Lab, Stony Brook University
-</h3>
-
 <img src="figures/intro.jpg" width="900"/>
 
 </div>
