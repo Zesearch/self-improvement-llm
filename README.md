@@ -1,6 +1,6 @@
 <div align="center">
 
-# Self-Improvement of Large Language Models: A Technical Overview and Future Outlook
+# Self-Improvement of Large Language Models:<br>A Technical Overview and Future Outlook
 
 <img src="figures/intro.jpg" width="900"/>
 
