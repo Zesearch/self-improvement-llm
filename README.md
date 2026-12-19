@@ -15,13 +15,14 @@
 </div>
 
 <h3 align="center">
-  <a href="https://arxiv.org/abs/2603.25681v3">Paper</a> ·
-  <a href="https://zesearch.github.io/self-improvement-llm-website/">Website</a> ·
-  <a href="https://github.com/Zesearch/self-improvement-llm">GitHub</a>
+  <sub><img src="figures/tmlr.png" alt="TMLR" height="20"></sub> <a href="https://arxiv.org/pdf/2603.25681v3">Paper</a> ·
+  🌐 <a href="https://zesearch.github.io/self-improvement-llm-website/">Website</a> ·
+  📽️&nbsp;<a href="https://drive.google.com/file/d/144gsnWVcNxocS2kdkB10TosGteA9R5wm/view?usp=share_link">Slides</a>
 </h3>
 
 # News
 
+- **[2026.12]** 🎤 We gave a talk at the [**Empire AI Research Symposium**](https://empireai.freshdesk.com/support/solutions/articles/157000378387-inaugural-empire-ai-research-symposium). \[[**Slides**](https://drive.google.com/file/d/144gsnWVcNxocS2kdkB10TosGteA9R5wm/view?usp=share_link)\]
 - **[2026.09]** 🎉 Our paper was covered by the [**Stony Brook AI Innovation Institute**](https://ai.stonybrook.edu/about-us/News/stony-brook-researchers-develop-blueprint-self-improving-ai).
 - **[2026.09]** 🚀 We implemented the blueprint presented in the survey and realized [**Zevo**](https://zevoai.dev), a multi-agent self-improving system for evolving language models.
 - **[2026.09]** 🚀 We released the [**TMLR camera-ready version**](https://arxiv.org/abs/2603.25681v3) of our survey, with several recent references added.
@@ -38,6 +39,21 @@ We will continuously update the latest literature on self-improvement of LLMs in
 
 If you are also interested in self-improvement of LLMs or self-evolving agents, feel free to reach out!
 
+# Table of Contents
+
+- [Overview](#overview)
+- [Paper List](#paper-list)
+  - [Data Acquisition (§2)](#data-acquisition-2)
+  - [Data Selection (§3)](#data-selection-3)
+  - [Model Optimization (§4)](#model-optimization-4)
+  - [Inference Refinement (§5)](#inference-refinement-5)
+  - [Autonomous Evaluation (§6)](#autonomous-evaluation-6)
+  - [Challenges and Limitations (§7)](#challenges-and-limitations-7)
+  - [Potential Risks (§8)](#potential-risks-8)
+  - [Applications (§9)](#applications-9)
+- [Future Outlook (§10)](#future-outlook-10)
+- [Citation](#citation)
+- [Team](#team)
 
 # Overview
 As large language models (LLMs) continue to advance, relying solely on human supervision for further improvement is becoming increasingly difficult to scale. This shift is driven by two key factors:
@@ -1246,14 +1262,14 @@ Future systems must **balance autonomous improvement with human supervision** to
 If you find this work useful, please cite:
 
 ```bibtex
-@misc{yang2026selfimprovementlargelanguagemodels,
-      title={Self-Improvement of Large Language Models: A Technical Overview and Future Outlook},
-      author={Haoyan Yang and Mario Xerri and Solha Park and Huajian Zhang and Yiyang Feng and Sai Akhil Kogilathota and Jiawei Zhou},
-      year={2026},
-      eprint={2603.25681},
-      archivePrefix={arXiv},
-      primaryClass={cs.CL},
-      url={https://arxiv.org/abs/2603.25681}
+@article{yang2026selfimprovement,
+  title={Self-Improvement of Large Language Models: A Technical Overview and Future Outlook},
+  author={Haoyan Yang and Mario Xerri and Solha Park and Huajian Zhang and Yiyang Feng and Sai Akhil Kogilathota and Jiawei Zhou},
+  journal={Transactions on Machine Learning Research},
+  issn={2835-8856},
+  year={2026},
+  url={https://openreview.net/forum?id=7Sc51w6mIC},
+  note={Survey Certification}
 }
 ```
 
