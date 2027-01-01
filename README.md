@@ -706,6 +706,7 @@ The table below organizes SGO methods by their generation strategy, reward type,
 - [(2026, Jul) [ACL 2026] SEARL: Joint Optimization of Policy and Tool Graph Memory for Self-Evolving Agents](https://aclanthology.org/2026.acl-long.1125/)
 - [(2026, Jul) [ACL 2026 Findings] Remember Me, Refine Me: A Dynamic Procedural Memory Framework for Experience-Driven Agent Evolution](https://aclanthology.org/2026.findings-acl.829/)
 - [(2026, Aug) Break It Down, Pass It On: Cross-Task Skill Transfer in LLM Agents](https://arxiv.org/abs/2608.20274)
+- [(2026, Nov) Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction](https://arxiv.org/pdf/2611.10439)
 
 
 #### Tooling (§5.4.3)
